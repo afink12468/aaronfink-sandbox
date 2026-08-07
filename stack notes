@@ -1,0 +1,9 @@
+// A stack uses lifo. This means that in order to add something to the stack, you must add it to the top. The same goes for removing an element.
+// filo is another acronym to use for it. if you want to remove the first element added you have to remove all other elements first.
+
+// 5 function elements needed to work with stack: 
+
+//empty, size, push, pop, top
+
+// push: Adding an element to the top of the stack without alterting any other elements.
+// pop: removing an element from the top of the stack without altering any other elements.

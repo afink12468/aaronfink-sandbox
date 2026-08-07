@@ -1,0 +1,10 @@
+// Project: Password Hash Checker
+
+//The program will:
+
+Ask the user for a password.
+Store the password in a variable.
+Generate a SHA-256 hash from that password.
+Display the hash (optional, but useful for learning).
+Check whether the password exists in your password database file.
+Print a message indicating whether the password is safe or compromised.

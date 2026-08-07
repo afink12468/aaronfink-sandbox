@@ -1,0 +1,518 @@
+#include <string>
+
+// 
+// Arithmetic operators:
+int students = 20;
+students = students - 1;
+students -=1;       // These are the same.
+students --;
+
+
+
+
+
+// for getting user input of whole line:
+getline(cin>> ws,name);
+
+
+
+
+
+math functions:
+#include <cmath>
+max(a,b) (for getting the max of data set) 
+min(a,b) (for getting the min of data set) 
+pow(a,b) (a to the power of b) 
+sqrt(a) (square root of a) 
+abs(a) (absolute value of a) 
+round(a) (rounds value to lower integer) 
+ceil(x) (rounds value up everytime) 
+floor(x) (rounds value down everytime) 
+
+
+
+
+
+
+// switches
+int month;
+switch(month){
+case 1:
+cout << "January" << ;
+
+case 2:
+cout << "February" << ;
+}
+
+
+
+
+
+
+// logical operators
+if(temp < 30 && temp >0 ) {  // both conditions have to be true to fit criteria
+  cout << "The temp is good" << ;
+}
+
+
+if(temp < 30 || temp <0 ) {  // Only one condition has to be true to fit criteria
+  cout << "The temp is good" << ;
+}
+
+(!) reverses the logic of what you are checking
+
+
+
+
+
+// string functions
+.length() checks the length of a string 
+.empty() checks whether or not the string is empty
+.clear() clears a string
+.append("Aaron") adds a string on top of another string
+.at(0) shows the character at any index in the string
+.insert(1,"e") inserts a character at a specific index in the string
+.find('') finds the character you define in the string (if it exists) 
+.erase(0,3) erases the characters in the string for the indexes you define
+
+
+
+
+
+
+//loops
+
+for(int i = 0, i++ , i<3) 
+i += 2. // this counts up in iterations by 2 each time.
+
+while(name.empty()) {
+    cout << "Enter your name" <<;
+    getline(cin>> ws,name);
+}
+
+int number;
+do{
+    cout << "Enter a positive number" << endl;
+    cin >> number;
+} while (number < 0) ;
+
+for(int i = 1, i <= 20, i++) {
+if(i == 13) {
+  break;
+}
+  cout << i << endl;
+}
+
+
+
+
+// break: breaks out of a loop. 
+// continue: skips a certain iteration in the loop. 
+
+ // nested loops:
+
+ for(int i = 1, i <= 3, i++) { 
+
+ for(int j = 1, j <= 10, j++) {
+  cout << j << ;
+ }
+}
+ // this prints numbers up to 10 three times
+
+
+ 
+ 
+ 
+ 
+ //functions
+ //function definition (outside of main) 
+ void happybirthday(string name, int age) {
+  cout << " Happy birthday. " << endl;
+ }
+
+
+ // function call (calling it in the function to use it) 
+ happybirthday(name , age) ;
+
+ // If you want to use a data type in functions, you have to include the parameter in the function definition and the variable name in the call.
+ string name = "Aaron" ;
+ int age;
+ void happybirthday(string name, int age) {
+  cout << name << endl;
+ }
+
+ happybirthday(name,age) ;
+
+ 
+ 
+ 
+ 
+ 
+ // returns: returning a value back to the spot where you called the function.
+ double length = 3.4;
+ double width = 4.6;
+
+
+
+double calcarea(double length1, double length2) {
+  return length1 * length2 ;
+}
+
+calcarea(length, width) ; // This calculates the area of a rectangle using the already set up variables by using them in the function call and returning the area at the end. 
+
+
+
+
+
+// overloaded functions
+
+void bakePizza() {
+  cout << "Here is your pizza" << endl;
+}
+
+bakePizza() ; 
+
+void bakePizza(string topping1) {
+  cout << "Here is your " << topping1 << "pizza" << endl; 
+}
+
+string "pepperoni";
+bakePizza("pepperoni") ;
+// These two functions have the same name, but they are recognized differently because they have different parameters.
+
+
+
+
+
+
+
+// variable scope. (local / global) 
+
+// local variables are declared inside a function or block of code.
+// global variables are universal and declared outside of all functions.
+
+** You can reuse a variable name as long as the scopes are different.
+
+
+
+
+
+
+
+// arrays
+
+string car[] = {"Corvette" , "Mustang" , "Camry"} ;
+cout << car[0] << endl; // This prints the first element in the array, the corvette. Use the index of the one you want to integrate.
+
+string cars[3] ;
+
+cars[0] = "Mustang" ; // This is another way to do it, but you have the fill the indexes that you set. So this would need 3 variables.
+cars[1] = "Corvette" ; 
+cars[2] = "Camry" ; 
+
+
+
+
+
+// sizeof() operator.
+
+double gpa = 2.5 ;
+
+cout << sizeof(gpa) << endl; // This prints the maximum amount of bytes allocated to this variable.
+
+string name = "Aaron" ;
+cout << sizeof(name) << endl;
+
+char grades[3] ;
+cares [0] = 'A' ;
+cares [1] = 'B' ;
+cares [2] = 'C' ;
+
+cout << sizeof(grades) << endl; // This would be 3 bytes because each char is only 1 byte of memory. int is 4 bytes, and double is 8 bytes. 
+
+string students[] = {"Aaron" , "Derrick" , "Johhny"} ;
+cout << sizeof(students) / sizeof(string) << endl; // This would be useful for calculating the amount of elements in the "students" array.
+
+
+
+// iterate over an array
+
+string students[] = {"Aaron" , "Johhny", "Deejayyyy" , "Tomas"} ; 
+
+cout << students[2] << endl; // This displays the second index of the array. In order to print each element in the array in this manner, you would have to type this line out for each index. 
+
+
+
+
+
+
+// A for loop would be a better approach to printing each index.
+
+for(int i = 0, i < sizeof(students) / sizeof(string), i++) { 
+  cout << students[i] << endl;   // this for loop prints the elements in the array.
+}
+
+
+
+
+
+
+
+// for each loop
+
+string students[] = {"Aaron" , "Yonder" , "Tara"} ;
+
+for(string student : students) {
+  cout << student << endl;
+}
+
+int grades[] = {65, 45, 89, 90} ;
+
+for(int grade: grades) {
+  cout << grade << endl;     // for every grade in grades, we display each grade in grades.
+}
+
+
+
+
+
+
+
+// pass array to function
+
+double getTotal(double prices[], int size) 
+
+
+
+double prices[] = {49.99, 45.99, 40.34, 50.01} ;
+double total = getTotal(prices, size) ;  // when you are passing an array to a function, you don't need a set of square brackets. "Only in the function definition and header" .
+
+int size = sizeof(prices) / sizeof(prices[0]) ; // This calculates how many elements are in the array so that the for loop in the function can be done without the actual array size being passed.
+
+double getTotal(double prices[], int size) {
+double total = 0;
+
+for(int i = 0, i < size , i++) {  // Usually in this scenario you would compare i to the size of the array, but that won't work because the array becomes a pointer once it is passed to a function. 
+total += prices[i] ;  // Instead, we have to explicitly tell the function how many elements are in the array.
+return total;
+}
+}
+
+
+
+
+
+
+// searching an array for an element.
+
+int numbers[] = {1,2,3,4,5,6,7,8,9,10} ; 
+
+int size = sizeof(numbers) / sizeof(numbers[0]) ; 
+
+int index ;
+
+int mynum ;
+
+cout << "Enter element to search for." << endl;
+cin >> mynum ;
+
+index = searchArray(numbers, size, mynum) ;  // In the function call, we use the elements that match the function definition. 
+
+if (index == -1) {
+  cout << "Your number was not found." << endl;
+}
+
+else {
+  cout << "The index for your number is " << numbers[mynum] << endl; // This prints the final index of the number you inputted. (If found in the search) .
+}
+
+int searcharray(int array[], int size, int element) // This function returns an integer. (The index of the element we are searching for.)
+
+int searcharray(int array[], int size, int element) {  
+for (int i = 0; i < size; i++) {
+if(array[i] == element) {
+  return i;   // This for loop returns the index (if found) of the matching element. So if the user chooses number 3, it would return the index (2). If nothing is found it returns -1 (which means something isn't found.)
+}
+else{
+  return -1;
+}
+}
+
+}
+
+
+
+// how to sort an array using bubble sort
+
+// With a bubble sort, you start with the beginning of the array and compare that number to the one directly to the right of it. If the starting number is greater than the number next to it, you 
+// have to swap those elements so that it makes sense in chronological order.
+// The element that you remove gets stored in a temporary variable.
+// This method goes through the entire array sorting numbers as many times as it takes before all numbers are in the right order.
+
+// bubble sort code:
+
+#include <iostream>
+
+void sort(int array[], int size)
+
+int main() {
+
+int array[] = {5,3,2,9,7,4,1,8,10,6} ;
+
+int arraysize = sizeof(array) / sizeof(array[0]) ;
+
+
+
+for(int element:array) {
+  cout << element << endl;
+}
+
+
+
+sort(array, size) ;
+
+
+
+
+
+
+
+
+  return 0;
+}
+
+void sort(int darray[], int dsize) {
+int temp;
+for(int i = 0; i < dsize - 1; i++) { // In this condition, you set i to be less than size - 1 because once the sort gets to the end of the array, everything will be sorted and there will be nothing to compare the last element to.
+ for(int j = 0; j < dsize - i - 1; j++) {
+  if(darray[j] > darray[j + 1]) { // In this loop, j is the element on the left and j + 1 is the element on the right. 
+    temp = darray[j] ; // If the element on the left is greater than the element on the right, it is out of place and needs to be swapped.
+    darray[j] = darray[j+1] ; // We swap them by placing the j element into a temp variable and then moving j + 1 to the left spot then moving j to the right spot.
+    darray[j + 1] = temp;
+
+  }
+ }
+}
+}
+
+
+
+// fill function
+
+string foods[] = {foods,foods,foods,foods,foods,foods,foods,foods.foods,foods} ; // (This is impractical) 
+
+fill(foods, foods + 100, "Pizza") // This fills the foods array with the specific pizza term 100 times.
+
+const int arraysize = 100;
+int array[arraysize] ;
+
+fill(foods,foods + size/3, "pizza") ;
+fill(foods,foods + size/3, "chocolate") ;
+fill(foods, foods+ size/3, "Chipotle") ; // This fills the 100 elements in the array with and even thirds amount of the items listed. 
+// In the fill function, the first item is what you add to, the second item is how much you add, and the third item is what you are adding.
+
+
+
+
+
+
+// Fill an array with user input
+
+string foods[5] ; // Because we have to have a value for the array for it to run, we need this placeholder value. 
+
+int size = sizeof(foods) / sizeof(foods[0]) ;
+
+for(int i = 0, i < size, i++) {
+  cout << "Enter a food item or q to quit: " << i << endl;
+  getline(cin , foods[i])  ; // This fills the array with the user input.
+
+  if (foods[i] == 'q') {
+    break; // if you wanted the q element to not be in the array, you would have to add a temporary variable.
+  }
+}
+
+for(string food: foods) {
+  cout << food << ;
+}
+
+// multidimensional arrays
+
+// A multidimensional array is an array that is made up of other arrays.
+// They can represent tables on matrices of data.
+
+string cars[][3] =  {{"Mustang", "Escape" , "F-150",} 
+                    {"Corvette" , "Equinox" , "Silverado",}
+                    {"Challenger", "Durango", "Ram 1500"} } ;
+// You need 2 square brackets to made a 2d array. The first row determines the rows and the second row determines the columns. You don't have to initialize the rows but you do have to initialize the columns.
+
+cout << cars[0][0] << endl; // This would be the mustang
+cout << cars[0][1] << endl; // This would be the escape
+cout << cars[1][0] << endl; // This would be the Corvette
+
+int rows = sizeof(cars) / sizeof(cars[0]) ;
+int columns = sizeof(cars[0]) / sizeof(cars[0][0]) ;  // This determines how many elements are in the 2d array by counting the rows and columns.
+
+for(int i = 0; i < rows; i ++) {
+  for(int j = 0; j < columns, j ++) { // This nested for loop iterates through each element in the array. First by rows and then by columns. It then prints every row element and every columnn element.
+    cout << cars[i][j] << endl;
+  }
+}
+
+// Memory Addresses
+// A memory address is a location in memory where data is stored.
+// This address can be accessed with this operator: &
+
+string name = "Bro" ;
+int age = 21;
+bool student = true;
+
+cout << &name << endl; // This displays the memory address of the variable "name" in the computer's memory. It shows them in hexadecimal form.
+
+// pass by value vs pass by reference
+
+string x = "Kool-aid" ;
+string y = "Water" ;
+
+string temp;
+
+temp = x;
+x = y;
+y = temp;  // To swap the two variables.
+
+cout << x << endl;
+cout << y << endl; 
+
+// Now, we make a function that will swap the two variables for us.
+
+void swap(string i, string j) {
+  string temp;
+
+temp = j;
+j = y;
+i = temp;
+}
+
+swap(x,y) ; // When we call this, the components don't actually swap.
+// This is because we are passing the variables by value, and not by reference. This only contains a copy of the arguments we are trying to use.
+// Instead, we need to pass by reference, which is a reference to the memory address of the variable.
+
+void swap(string &i, string &j) {  // The memory address indicator '&' will fix this issue. It also needs to be included in the function header.
+  string temp;
+
+temp = j;
+j = y;
+i = temp;
+}
+
+// Passing by value only contains an argument of the value of the variable. Passing by reference includes the actual memory address of the varible.
+
+
+
+
+
+
+
+// const parameters
+// This is a parameter that is read-only.
+
+
